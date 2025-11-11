@@ -1,0 +1,176 @@
+﻿body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+
+
+/* Encabezado */
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:#ca7f44;
+  padding: 10px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #ffe7a3;
+}
+
+.iconos img {
+  width: 30px;
+  height: 30px;
+}
+
+.banner{
+  width: 100%;
+  height: 500px;
+  background-image:url( baner.png) ;
+  background-size: cover;
+  background-position: center;
+}
+
+.btn {
+  background-color: #ffe7a3;
+  color: #D35400;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #f5d77a;
+}
+
+/* Sección Panadería */
+.panaderia {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: #f7f7f7;
+}
+
+.panaderia h2 {
+  color: #D35400;
+  margin-bottom: 40px;
+}
+
+ .productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  justify-items: center;
+}
+
+.producto {
+  text-align: center;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding-bottom: 1rem;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.producto img {
+  width: 100%;
+  height: 80%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.producto h3 {
+  font-size: 1.1rem;
+  color: #C75C00;
+  margin: 0.8rem 0 0.2rem 0;
+}
+
+.precio {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #a10d0d;
+  margin: 0.2rem 0 0.5rem 0;
+}
+/* Sección Pedidos */
+.pedidos {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: #f7f7f7;
+}
+
+.pedidos h2 {
+  color: #D35400;
+  margin-bottom: 10px;
+}
+
+.pedidos p {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Sección Nosotros */
+.nosotros {
+  padding: 60px 40px;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+.nosotros h2 {
+  color: #D35400;
+  margin-bottom: 15px;
+}
+
+.nosotros p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Footer */
+.footer {
+  background-color: #ca7f44;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
